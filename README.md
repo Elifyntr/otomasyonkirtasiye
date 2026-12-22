@@ -12,11 +12,11 @@ Bu proje, satış kaydı açma, ürün seçimi, müşteri/kategori düzeni ve ge
 - İlişkisel veritabanı yapısı (`Table_Categories`, `Table_Products`, `Table_Customers`, `Table_Sales`) ve stok güncelleme mantığı
 
 ## Ekran Görüntüleri
-Görselleri depoda `docs/` klasörüne yükledikten sonra dosya adlarını kendi yüklediklerinle eşleştirebilirsin:
+Görselleri depoda `docs/` klasörüne yükledikten sonra dosya adlarını kendi yüklediklerinle eşleştir:
 
-- Giriş / Başlangıç Ekranı: `![Giriş Ekranı](docs/giris-ekrani.png)`
-- Ana Satış Ekranı (`Form1`): `![Ana Ekran](docs/form1-tasarim.png)`
-- Veritabanı Diyagramı: `![Veritabanı Diyagramı](docs/veritabani-diyagrami.png)`
+![Giriş Ekranı](docs/giris-ekrani.png)
+![Ana Ekran](docs/form1-tasarim.png)
+![Veritabanı Diyagramı](docs/veritabani-diyagrami.png)
 
 ## Kullanılan Araçlar
 - C# Windows Forms
