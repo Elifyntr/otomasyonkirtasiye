@@ -1,3 +1,4 @@
+<img width="748" height="440" alt="Ekran görüntüsü 2026-12-22 213453" src="https://github.com/user-attachments/assets/fac28fbf-256d-4332-8983-2b7415b4bceb" />
 # Kırtasiye Otomasyonu
 
 Kırtasiye işletmelerinin günlük satış, ürün ve kayıt takibini tek bir masaüstü ekranında toplamayı amaçlayan C# Windows Forms ve SQL Server tabanlı uygulama.
