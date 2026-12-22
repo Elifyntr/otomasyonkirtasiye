@@ -54,7 +54,7 @@
             this.cmbUrun.FormattingEnabled = true;
             this.cmbUrun.Location = new System.Drawing.Point(70, 38);
             this.cmbUrun.Name = "cmbUrun";
-            this.cmbUrun.Size = new System.Drawing.Size(314, 25);
+            this.cmbUrun.Size = new System.Drawing.Size(446, 25);
             this.cmbUrun.TabIndex = 0;
             // 
             // cmbMusteri
@@ -62,14 +62,14 @@
             this.cmbMusteri.FormattingEnabled = true;
             this.cmbMusteri.Location = new System.Drawing.Point(70, 67);
             this.cmbMusteri.Name = "cmbMusteri";
-            this.cmbMusteri.Size = new System.Drawing.Size(314, 25);
+            this.cmbMusteri.Size = new System.Drawing.Size(446, 25);
             this.cmbMusteri.TabIndex = 1;
             // 
             // txtAdet
             // 
             this.txtAdet.Location = new System.Drawing.Point(70, 133);
             this.txtAdet.Name = "txtAdet";
-            this.txtAdet.Size = new System.Drawing.Size(133, 23);
+            this.txtAdet.Size = new System.Drawing.Size(243, 23);
             this.txtAdet.TabIndex = 2;
             this.txtAdet.TextChanged += new System.EventHandler(this.txtAdet_TextChanged);
             // 
@@ -80,7 +80,7 @@
             this.btnEkle.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEkle.Font = new System.Drawing.Font("Arial Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEkle.ForeColor = System.Drawing.Color.White;
-            this.btnEkle.Location = new System.Drawing.Point(514, 137);
+            this.btnEkle.Location = new System.Drawing.Point(730, 154);
             this.btnEkle.Name = "btnEkle";
             this.btnEkle.Size = new System.Drawing.Size(174, 33);
             this.btnEkle.TabIndex = 3;
@@ -95,7 +95,7 @@
             this.btnListele.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnListele.Font = new System.Drawing.Font("Arial Black", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnListele.ForeColor = System.Drawing.Color.White;
-            this.btnListele.Location = new System.Drawing.Point(730, 137);
+            this.btnListele.Location = new System.Drawing.Point(943, 151);
             this.btnListele.Name = "btnListele";
             this.btnListele.Size = new System.Drawing.Size(167, 34);
             this.btnListele.TabIndex = 4;
@@ -110,7 +110,7 @@
             this.btnGuncelle.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGuncelle.Font = new System.Drawing.Font("Arial Black", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGuncelle.ForeColor = System.Drawing.Color.White;
-            this.btnGuncelle.Location = new System.Drawing.Point(514, 201);
+            this.btnGuncelle.Location = new System.Drawing.Point(730, 237);
             this.btnGuncelle.Name = "btnGuncelle";
             this.btnGuncelle.Size = new System.Drawing.Size(174, 33);
             this.btnGuncelle.TabIndex = 5;
@@ -125,7 +125,7 @@
             this.btnSil.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSil.Font = new System.Drawing.Font("Arial Black", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSil.ForeColor = System.Drawing.Color.White;
-            this.btnSil.Location = new System.Drawing.Point(730, 201);
+            this.btnSil.Location = new System.Drawing.Point(943, 237);
             this.btnSil.Name = "btnSil";
             this.btnSil.Size = new System.Drawing.Size(167, 33);
             this.btnSil.TabIndex = 6;
@@ -135,11 +135,16 @@
             // 
             // dgvSatislar
             // 
+            this.dgvSatislar.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.dgvSatislar.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvSatislar.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.DisplayedCells;
             this.dgvSatislar.BackgroundColor = System.Drawing.Color.Gainsboro;
             this.dgvSatislar.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvSatislar.Location = new System.Drawing.Point(-6, 350);
+            this.dgvSatislar.Location = new System.Drawing.Point(-20, 461);
             this.dgvSatislar.Name = "dgvSatislar";
-            this.dgvSatislar.Size = new System.Drawing.Size(1351, 238);
+            this.dgvSatislar.Size = new System.Drawing.Size(1189, 779);
             this.dgvSatislar.TabIndex = 7;
             this.dgvSatislar.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvSatislar_CellClick);
             this.dgvSatislar.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvSatislar_CellContentClick);
@@ -176,9 +181,9 @@
             this.panelHeader.BackColor = System.Drawing.Color.SteelBlue;
             this.panelHeader.Controls.Add(this.label4);
             this.panelHeader.ForeColor = System.Drawing.SystemColors.Menu;
-            this.panelHeader.Location = new System.Drawing.Point(-2, -7);
+            this.panelHeader.Location = new System.Drawing.Point(-2, -24);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(1333, 73);
+            this.panelHeader.Size = new System.Drawing.Size(1333, 85);
             this.panelHeader.TabIndex = 11;
             this.panelHeader.Paint += new System.Windows.Forms.PaintEventHandler(this.panelHeader_Paint);
             // 
@@ -187,7 +192,7 @@
             this.label4.AutoSize = true;
             this.label4.BackColor = System.Drawing.Color.SteelBlue;
             this.label4.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(26, 26);
+            this.label4.Location = new System.Drawing.Point(26, 33);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(412, 32);
             this.label4.TabIndex = 0;
@@ -206,7 +211,7 @@
             this.groupBox1.Font = new System.Drawing.Font("Microsoft YaHei UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox1.Location = new System.Drawing.Point(30, 84);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(409, 200);
+            this.groupBox1.Size = new System.Drawing.Size(660, 233);
             this.groupBox1.TabIndex = 12;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "SATIŞ GİRİŞ İŞLEMLERİ";
@@ -225,7 +230,7 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(12, 331);
+            this.label6.Location = new System.Drawing.Point(-5, 442);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(151, 16);
             this.label6.TabIndex = 14;
@@ -237,7 +242,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Control;
             this.BackgroundImage = global::otomasyonkirtasiye.Properties.Resources.WhatsApp_Image_2026_12_22_at_11_19_08;
-            this.ClientSize = new System.Drawing.Size(1305, 588);
+            this.ClientSize = new System.Drawing.Size(1143, 867);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.panelHeader);
@@ -249,6 +254,7 @@
             this.Name = "Form1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form1";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvSatislar)).EndInit();
             this.panelHeader.ResumeLayout(false);
